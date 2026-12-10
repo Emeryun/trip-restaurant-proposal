@@ -12,6 +12,8 @@ Ask where, when, where the group stays and who travels first, then build a page 
 
 Each meal has 2 to 4 parallel options. No first choice or backup labels, since that choice belongs to the travellers.
 
+Style updates (December 2026): ask the user for a colour scheme before building; order the atlas A to Z; use short, large filter pills with a small grey note on the guide status; keep the page from looking AI-made with light motion only; reserve red for selection only (hearts and the copy-list button), so the reader can be told to just press the red button; add verified Instagram, Facebook or video links to atlas cards where they exist.
+
 ## Files
 
 - `SKILL.md` — the portable instructions. Give this file to any AI assistant and ask it to follow it.
