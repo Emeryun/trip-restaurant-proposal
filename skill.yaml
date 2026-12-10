@@ -1,0 +1,5 @@
+name: "trip_restaurant_proposal"
+title: "Trip Restaurant Proposal"
+description: "Build a clean three block restaurant proposal page for a trip, with a restaurant atlas, a date by date plan and a shared selection list, after asking where, when, where they stay and who travels."
+category: "Travel and local plans"
+include_in_prompt: true
